@@ -177,12 +177,12 @@
             </div>
           </article>
           <article class="project reveal">
-            <div class="project__img"><img src="assets/img/proj-ab-test-analysis.png" alt="Forest plot of conversion lift with 95% confidence intervals, overall and by device and user type" loading="lazy" width="900" height="488"></div>
+            <div class="project__img"><img src="assets/img/proj-ab-test-analysis.png" alt="A/A false positive rate rising with daily peeking, and false positive rate against power for four reading rules" loading="lazy" width="900" height="360"></div>
             <div class="project__body">
-              <p class="project__metric"><strong>+13.1%</strong> mobile conversion lift (Holm p 0.042)</p>
+              <p class="project__metric"><strong>26.7%</strong> false positives from daily peeking vs 5.0% with weekly O'Brien-Fleming looks</p>
               <h3>A/B Test Analysis</h3>
-              <p>Planned, checked and read out a checkout A/B test: power analysis, sample-ratio and balance checks, z and t tests with bootstrap intervals, and Holm-corrected segment cuts. Overall lift was +6.2% but not significant, so the memo recommends a mobile-only follow-up test.</p>
-              <ul class="tags"><li>A/B testing</li><li>statsmodels</li><li>Power analysis</li><li>Bootstrap</li><li>Python</li></ul>
+              <p>Reads out a checkout A/B test end to end: validity checks, CUPED and regression-adjusted estimates, non-inferiority guardrails and Holm/BH-corrected segments, checked against a known truth over 200 re-run experiments. Conversion rose 9.1% (p 0.007), but an order-value guardrail holds the rollout at 50% pending a follow-up test.</p>
+              <ul class="tags"><li>A/B testing</li><li>CUPED</li><li>Sequential testing</li><li>statsmodels</li><li>Python</li></ul>
               <a class="link-arrow" href="https://github.com/teozkose/ab-test-analysis" target="_blank" rel="noopener">View on GitHub</a>
             </div>
           </article>
