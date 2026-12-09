@@ -137,12 +137,12 @@
         <div class="projects" id="projects-track" tabindex="0" aria-label="Projects, scroll sideways for more">
           <!-- projects:start -->
           <article class="project reveal">
-            <div class="project__img"><img src="assets/img/proj-retail-price-elasticity-markdown.png" alt="Bar chart comparing revenue and margin across five markdown scenarios" loading="lazy" width="900" height="450"></div>
+            <div class="project__img"><img src="assets/img/proj-retail-price-elasticity-markdown.png" alt="Revenue lift and margin change of the markdown plan over 200 elasticity draws, and how often each product keeps its depth" loading="lazy" width="900" height="263"></div>
             <div class="project__body">
-              <p class="project__metric"><strong>+14.6%</strong> revenue at the same margin</p>
+              <p class="project__metric"><strong>-3.66 &rarr; -1.57</strong> elasticity once quantity-discount bias is removed</p>
               <h3>Price Elasticity and Markdown Optimization</h3>
-              <p>Estimated how demand for 60 retail products responds to price, then picked the best markdown for each one with a mixed-integer program under inventory and margin limits.</p>
-              <ul class="tags"><li>Python</li><li>Regression</li><li>PuLP</li><li>Optimization</li><li>Pricing</li></ul>
+              <p>Estimated how demand for 60 gift products responds to price, using only the seller's list-price changes because the paid price mostly tracks bulk discounts. The markdown plan lifts revenue +10.5% on point estimates but wins in only 22% of bootstrap draws, so the recommendation is a randomized pilot.</p>
+              <ul class="tags"><li>Partial pooling</li><li>2SLS</li><li>Bootstrap</li><li>PuLP</li><li>Python</li></ul>
               <a class="link-arrow" href="https://github.com/teozkose/retail-price-elasticity-markdown" target="_blank" rel="noopener">View on GitHub</a>
             </div>
           </article>
